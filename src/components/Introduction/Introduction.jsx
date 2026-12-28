@@ -10,7 +10,7 @@ const Introduction = () => {
   const [letterClass, setLetterClass] = useState("text-animate-fast");
 
   const [typeEffect] = useTypewriter({
-    words: ["Cloud Messenger", "3X AWS Certified", "Software Engineer", "Mentor & Professional", "Training Specialist"],
+    words: ["Cloud Messenger", "4X AWS Certified", "AWS re/Start Instructor", "Senior Trainer & Mentor", "Cloud & DevOps Specialist"],
     loop: {},
     typeSpeed: 100,
     deleteSpeed: 50,
@@ -50,7 +50,7 @@ const Introduction = () => {
             <Cursor />
           </h1>
           <h3 className="intro-sub">
-            I'm a <Link>Software Engineer, Mentor, & Professional</Link> based in Bengaluru, Karnataka - currently working at Itvedant Education Pvt. Ltd. As a <Link>Senior Trainer</Link>, I specialize in mentoring and applying cutting-edge cloud technologies on the <Link>Amazon Web Services (AWS)☁️</Link> platform with <Link>DevOps</Link> tools.
+            <Link>Senior Trainer</Link> at Itvedant Education Pvt. Ltd. and Instructor at <Link>☁️ AWS re/Start</Link> — helping people get <Link>Cloud-Ready &amp; Job-Ready 🚀</Link> and making your L’EARN’ing journey simple, practical &amp; career-focused. With over <Link>16 years</Link> of hands-on experience, including <Link>8 years in Cloud</Link> and <Link>5.5 years in DevOps</Link>, I mentor learners and professionals in <Link>Amazon Web Services (AWS)☁️</Link> with DevOps tools — Linux | Git | Docker | Kubernetes (K8S) | Terraform.
           </h3>
           <h3 className="intro-button">
             <a
@@ -60,6 +60,16 @@ const Introduction = () => {
               Check out my resume !
             </a>
           </h3>
+          <h3 className="intro-button">
+            <a target="_blank" rel="noopener noreferrer" href="https://tech-info-tainment.vercel.app/">
+              ⚡ Tech-Info-tainment — Daily Jobs, News, Shorts &amp; Podcast
+            </a>
+          </h3>
+          <p className="intro-sub">
+            <a target="_blank" rel="noopener noreferrer" href="https://builder.aws.com/community/@rasikresearcher">AWS Builder Center</a>
+            {"  •  "}
+            <a target="_blank" rel="noopener noreferrer" href="https://dev.to/cloudmessagenger">dev.to Articles</a>
+          </p>
         </Fade>
       </div>
     </section>
