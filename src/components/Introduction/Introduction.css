@@ -121,3 +121,20 @@
     margin-top: 40px;
   }
 }
+
+/* --- Fix 28 Dec 2026: hero name fully below fixed nav --- */
+.intro-center-main { padding-top: 130px; box-sizing: border-box; }
+.center-container { min-height: calc(100vh - 130px); padding: 24px 0 48px; box-sizing: border-box; justify-content: center; }
+.intro-name { line-height: 1.12; font-size: clamp(2.4rem, 6vw, 4.3rem); margin: 0; }
+.intro-main { line-height: 1.05; font-size: clamp(2.2rem, 5.6vw, 4.1rem); }
+.intro-sub { max-width: 640px; }
+@media (max-width: 1024px) {
+  .intro-center-main { padding-top: 110px; }
+  .center-container { min-height: calc(100vh - 110px); }
+}
+@media (max-width: 768px) {
+  .intro-center-main { padding-top: 100px; }
+  .center-container { min-height: calc(100vh - 100px); padding: 16px 0 40px; }
+  .intro-name { font-size: clamp(2rem, 10vw, 2.6rem); }
+  .intro-main { font-size: clamp(1.9rem, 9vw, 2.4rem); }
+}

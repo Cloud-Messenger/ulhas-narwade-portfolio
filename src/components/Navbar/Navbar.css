@@ -210,3 +210,28 @@ nav .container {
     display: block;
   }
 }
+
+/* --- Fix 28 Dec 2026: slimmer, uncrowded nav --- */
+nav .container { padding: 14px 28px; gap: 16px; }
+.links ul { flex-wrap: nowrap; }
+.links ul li { padding: 0 7px; white-space: nowrap; }
+.links ul li a { font-size: 13px; white-space: nowrap; }
+.links ul li a span { padding: 0 4px; }
+.links ul li:last-child a { padding: 8px 13px; }
+@media (max-width: 1200px) {
+  nav .container { padding: 12px 18px; }
+  .links ul li { padding: 0 5px; }
+  .links ul li a { font-size: 12px; }
+}
+/* Hamburger earlier so 8 links never crowd tablet/small laptop */
+@media (max-width: 1024px) {
+  #menu-btn { display: block; }
+  .logo { position: fixed; top: 18px; z-index: 10; left: 24px; }
+  .menu-icon { margin: 0; padding: 0; z-index: 10; position: fixed; top: 22px; right: 24px; transition: var(--transition); }
+  .links ul li { display: none; }
+  .nav-links-mobile { position: absolute; display: block; list-style: none; text-align: end; top: 10%; left: 0; width: 100%; background-color: #031e1fd7; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: all 0.2s; }
+  .nav-links-mobile ul { padding: 0; width: 100%; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .nav-links-mobile ul li { padding-bottom: 26px; font-size: 1.3rem; text-align: center; }
+  .nav-links-mobile ul li a { color: var(--lightest-slate); display: block; }
+  .nav-links-mobile ul li a span { color: var(--green); display: block; }
+}
