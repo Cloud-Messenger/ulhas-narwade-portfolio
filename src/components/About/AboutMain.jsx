@@ -1,6 +1,6 @@
 import React from "react";
 import { Fade } from "react-awesome-reveal";
-import profile from "../../assets/images/profileImage.jpg";
+import profile from "../../assets/images/profileData";
 import { Link } from "react-router-dom";
 
 const AboutMain = () => {
@@ -42,7 +42,7 @@ const AboutMain = () => {
         <div className="about-main-right">
           <Fade>
             <div className="about-image-cover">
-              <img className="about-main-right-image" src={profile} alt="" />
+              <img className="about-main-right-image" src={profile} alt="Ulhas Narwade" />
             </div>
           </Fade>
         </div>

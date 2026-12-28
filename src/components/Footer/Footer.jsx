@@ -8,9 +8,9 @@ const Footer = () => {
         <div className="footer-text">
           <a
             className="hover-underline-animation"
-            href="https://github.com/imAshutoshGupta"
+            href="https://muse.ai" target="_blank" rel="noopener noreferrer"
           >
-            Developed with a cup of ☕ by Ashutosh Gupta for Ulhas Narwade
+            Developed and powered by muse.ai for cloud-messenger
           </a>
         </div>
       </Fade>
