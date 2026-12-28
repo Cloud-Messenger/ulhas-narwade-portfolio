@@ -56,13 +56,28 @@ const Navbar = () => {
                 </Link>
               </li>
               <li>
+                <a href="https://tech-info-tainment.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  <span>03.</span>⚡ Tech-Info-tainment
+                </a>
+              </li>
+              <li>
+                <a href="https://builder.aws.com/community/@rasikresearcher" target="_blank" rel="noopener noreferrer">
+                  <span>04.</span>AWS Builder Center
+                </a>
+              </li>
+              <li>
+                <a href="https://dev.to/cloudmessagenger" target="_blank" rel="noopener noreferrer">
+                  <span>05.</span>dev.to
+                </a>
+              </li>
+              <li>
                 <a href="https://www.linkedin.com/in/ulhas-narwade-aws-certified-devops/" target="_blank" rel="noopener noreferrer">
-                  <span>03.</span>LinkedIn
+                  <span>06.</span>LinkedIn
                 </a>
               </li>
               <li>
                 <Link to="/contact">
-                  <span>04.</span>Contact
+                  <span>07.</span>Contact
                 </Link>
               </li>
               <li>
